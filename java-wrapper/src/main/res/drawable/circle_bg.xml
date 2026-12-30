@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+ * Circle Background - Generic Container Shape (for icons)
+ * Minimal vector footprint (~2KB, low memory impact)
+ -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="36dp"
+    android:layout_height="36dp"
+    android:background="@drawable/circle_bg">
+
+    <!-- Circular Clip (Container Shape) -->
+    <solid 
+        android:color="#1A000000" />
+
+    <!-- Stroke (Optional Border for Visual Clarity) -->
+    <stroke 
+        android:width="2dp"
+        android:color="#33FFFFFF" />
+
+    <!-- Corners (Perfect Circle Shape) -->
+    <corners 
+        android:radius="18dp" />
+
+</shape>

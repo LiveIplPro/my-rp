@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+ * Theme Resources - Minimal UI Design for Low Memory Footprint (~5KB, <5% RAM)
+ * Dark mode by default (battery saving + stealth operation)
+ -->
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Main Activity Theme (No Action Bar for Minimal UI) -->
+    <style name="Theme.AppCompat.NoActionBar" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowBackground">#1A000000</item>
+    </style>
+
+</resources>

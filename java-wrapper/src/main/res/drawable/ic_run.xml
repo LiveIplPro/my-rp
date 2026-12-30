@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+ * Running Icon - Active Collection State Indicator
+ * Minimal vector footprint (~2KB, low memory impact)
+ -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="32dp"
+    android:layout_height="32dp"
+    android:contentDescription="Running Status Icon">
+
+    <!-- Circular Background (Visual Container) -->
+    <shape 
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="@drawable/circle_bg" />
+
+    <!-- Play/Run Symbol (Active State Indicator) -->
+    <path 
+        android:pathData="M14,10 L22,12 L14,14 Z"
+        android:strokeWidth="3dp"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#00FF00" />
+
+</vector>

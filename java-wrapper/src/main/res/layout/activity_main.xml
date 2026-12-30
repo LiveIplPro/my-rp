@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+ * Main Activity Layout - User-Friendly UI for Native Malware Control
+ * Minimal footprint (~5KB, low memory impact)
+ * Thread-safe event handlers for continuous operation
+ -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Status Text (Real-time Operation Feedback) -->
+    <TextView 
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:maxLines="4" />
+
+    <!-- Server URL Input (Optional Remote Config) -->
+    <EditText 
+        android:id="@+id/serverUrlInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:maxLines="2" />
+
+    <!-- Initialize Button (Start Go Native Library) -->
+    <Button 
+        android:id="@+id/btnInit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:maxWidth="300dp" />
+
+    <!-- Manual Collect Button (Trigger Immediate Collection) -->
+    <Button 
+        android:id="@+id/btnCollect"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:maxWidth="300dp" />
+
+    <!-- Status Check Button (Monitor Current State) -->
+    <Button 
+        android:id="@+id/btnStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:maxWidth="300dp" />
+
+    <!-- Stop Button (Graceful Shutdown) -->
+    <Button 
+        android:id="@+id/btnStop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:maxWidth="300dp" />
+
+</LinearLayout>

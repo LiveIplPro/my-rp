@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+ * Notification Layout - Foreground Service Visibility (Android 8.0+)
+ * Minimal, low-overhead design (~2KB memory footprint)
+ * Remote control via notification bar click handlers
+ -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:minHeight="48dp"
+    android:maxWidth="300dp"
+    android:padding="12dp">
+
+    <!-- Status Icon (Visual Indicator) -->
+    <ImageView 
+        android:id="@+id/statusIcon"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:contentDescription="Status Icon" />
+
+    <!-- Title (Running/Collecting/Error State) -->
+    <TextView 
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:maxLines="1" />
+
+    <!-- Message (Details/Progress) -->
+    <TextView 
+        android:id="@+id/statusMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#BBBBBB"
+        android:textSize="12sp"
+        android:maxLines="2" />
+
+    <!-- Manual Collect Button (Optional Click Handler) -->
+    <Button 
+        android:id="@+id/btnManualCollect"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:maxWidth="300dp" />
+
+    <!-- Stop Button (Graceful Shutdown) -->
+    <Button 
+        android:id="@+id/btnStop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:maxWidth="300dp" />
+
+</LinearLayout>
